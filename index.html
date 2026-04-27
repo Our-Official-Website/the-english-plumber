@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The English Plumber | Amsterdam's Trusted Expat Plumber</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #004494;
+            --accent-green: #25D366; /* WhatsApp Green */
+            --dark-green: #128C7E;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --bg-light: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: white;
+            padding: 20px 0;
+            border-bottom: 3px solid var(--primary-blue);
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--primary-blue);
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--bg-light);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background-color: var(--dark-green);
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .trust-item {
+            flex: 1;
+            min-width: 250px;
+            margin: 10px;
+        }
+
+        .trust-item span {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* WhatsApp Pitch Section */
+        .whatsapp-section {
+            padding: 60px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .whatsapp-section h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary-blue);
+        }
+
+        .whatsapp-section ul {
+            text-align: left;
+            margin: 20px auto 30px auto;
+            max-width: 600px;
+            list-style-position: inside;
+        }
+
+        .whatsapp-section li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* Services & Hours */
+        .details-section {
+            background-color: var(--bg-light);
+            padding: 60px 20px;
+        }
+
+        .details-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+        }
+
+        .details-box {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+        }
+
+        .details-box h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 10px;
+        }
+
+        .details-box ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        .details-box li {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            color: #ccc;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .trust-bar { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>The English Plumber</h1>
+            <p>Amsterdam’s Trusted Expat Plumbing Expert Since 2011</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Expert Plumbing. Clear English. Zero Stress.</h2>
+            <p>With over 14 years of dedicated service in Amsterdam and a 9.2/10 Top Score rating, we provide transparent, professional plumbing solutions for expats and locals alike.</p>
+            <a href="https://wa.me/31640045376" class="btn" target="_blank">📲 Send a Photo of Your Issue on WhatsApp</a>
+        </div>
+    </section>
+
+    <section class="trust-bar">
+        <div class="trust-item">
+            <span>🏆</span>
+            <strong>Top Rated</strong>
+            <p>9.2/10 Customer Satisfaction Score</p>
+        </div>
+        <div class="trust-item">
+            <span>📅</span>
+            <strong>Established 2011</strong>
+            <p>14+ Years of Local Experience</p>
+        </div>
+        <div class="trust-item">
+            <span>🗣️</span>
+            <strong>100% English Speaking</strong>
+            <p>No language barriers, just clear explanations</p>
+        </div>
+    </section>
+
+    <section class="whatsapp-section">
+        <div class="container">
+            <h3>The Modern Way to Solve Plumbing Problems</h3>
+            <p>Forget calling and trying to explain a complex leak over the phone. We utilize WhatsApp to get your problem solved faster and more accurately.</p>
+            <ul>
+                <li><strong>Visual Diagnostics:</strong> Send us a photo or video of the leak, boiler, or clog.</li>
+                <li><strong>Accurate Estimates:</strong> By seeing the issue first, we arrive with the exact right parts, saving you time.</li>
+                <li><strong>Direct Communication:</strong> Get clear, written advice and arrival times directly to your phone.</li>
+            </ul>
+            <a href="https://wa.me/31640045376" class="btn" target="_blank">💬 Chat with Us on WhatsApp (+31 6 40 04 53 76)</a>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <div class="container details-grid">
+            <div class="details-box">
+                <h3>Our Core Expertise</h3>
+                <ul>
+                    <li>Leak Detection & Rapid Repair</li>
+                    <li>Kitchen & Bathroom Plumbing Installations</li>
+                    <li>Boiler & Radiator Services</li>
+                    <li>General Maintenance & Unclogging</li>
+                </ul>
+            </div>
+            <div class="details-box">
+                <h3>Operating Hours</h3>
+                <ul>
+                    <li><strong>Monday - Friday:</strong> 8:30 AM – 17:00 PM</li>
+                    <li><strong>Weekends:</strong> Emergency availability upon request</li>
+                </ul>
+                <p style="margin-top: 15px; font-size: 0.9em; color: var(--text-light);">
+                    <em>* Serving the Greater Amsterdam Area</em>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p><strong>The English Plumber</strong></p>
+            <p>Registered Amsterdam Business (KvK: 53858123)</p>
+            <p>WhatsApp: +31 6 40 04 53 76</p>
+            <p style="font-size: 0.8rem; margin-top: 20px; color: #777;">&copy; 2026 The English Plumber. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
